@@ -6,7 +6,7 @@ It is far from a complete driver, but it posesses fundamental functionality :)
 - RGB color setting
 - Brightness setting
 
-# Useage
+# Usage
 If you would like to test it yourself, do the following:
 
 ```C
