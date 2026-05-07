@@ -5,3 +5,19 @@ It is far from a complete driver, but it posesses fundamental functionality :)
 - Pin control (has to support RMT, refer to https://docs.espressif.com/projects/esp-idf/en/v6.0.1/esp32-s3/api-reference/peripherals/rmt.html)
 - RGB color setting
 - Brightness setting
+
+# Useage
+If you would like to test it yourself, do the following:
+
+```C
+git clone https://github.com/islam-adel-eng/WS2812_Driver.git
+```
+
+extract the folder, connect your esp32, and run the following commands in `WS2812_Driver/`
+```C
+esp-idf
+
+idf.py set-target [target esp32 chip]
+
+idf.py flash 
+```
